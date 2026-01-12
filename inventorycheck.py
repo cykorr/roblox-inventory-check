@@ -27,7 +27,7 @@ def detectChange(old_items, new_items):
     return added, removed
 
 
-userID = 363042553
+userID = 1
 url = f"https://inventory.roblox.com/v1/users/{userID}/assets/collectibles"
 
 data = requests.get(url)
